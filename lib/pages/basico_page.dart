@@ -41,7 +41,7 @@ class BasicoPage extends StatelessWidget {
                 ),
 
                 Icon(
-                  Icons.phone_android_sharp,
+                  Icons.developer_mode,
                   color: const Color.fromARGB(255, 59, 84, 197),
                   size: 55,
                 ),
@@ -54,7 +54,7 @@ class BasicoPage extends StatelessWidget {
             children: [
               Column(
                 children: [
-                  Icon(Icons.call_sharp, color: Colors.blue, size: 40),
+                  Icon(Icons.phone_callback, color: Colors.blue, size: 40),
                   Text(
                     'Llamada',
                     style: TextStyle(fontSize: 15, color: Colors.blue),
@@ -63,7 +63,7 @@ class BasicoPage extends StatelessWidget {
               ),
               Column(
                 children: [
-                  Icon(Icons.assistant_direction, color: Colors.blue, size: 40),
+                  Icon(Icons.directions, color: Colors.blue, size: 40),
                   Text(
                     'Dirección',
                     style: TextStyle(fontSize: 15, color: Colors.blue),
@@ -73,7 +73,7 @@ class BasicoPage extends StatelessWidget {
               Column(
                 children: [
                   Icon(
-                    Icons.system_security_update,
+                    Icons.system_update_tv_rounded,
                     color: Colors.blue,
                     size: 40,
                   ),
